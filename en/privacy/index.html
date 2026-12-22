@@ -27,8 +27,8 @@ footer{padding:30px 20px;text-align:center;color:var(--mut);font-size:14px;borde
 <header>
   <a href="/en" class="logo">Buildora<i>.</i></a>
   <div style="margin-left:auto;display:flex;align-items:center;">
-    <a href="/privacy" style="margin-right:15px;color:var(--mut);font-weight:normal;text-decoration:none;">UK</a>
-    <a href="/en/privacy" style="margin-right:20px;color:var(--text);font-weight:bold;text-decoration:none;">EN</a>
+    <a href="/privacy" style="margin-right:15px;color:var(--mut);font-weight:normal;text-decoration:none;">🇺🇦 UA</a>
+    <a href="/en/privacy" style="margin-right:20px;color:var(--text);font-weight:bold;text-decoration:none;">🇬🇧 EN</a>
     <button id="theme" style="margin-right:15px;background:none;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:4px 10px;cursor:pointer;font-size:16px;" aria-label="Toggle theme">◐</button>
     <a href="/en" style="color:var(--mut);text-decoration:none;">← Back to home</a>
   </div>
@@ -59,21 +59,10 @@ footer{padding:30px 20px;text-align:center;color:var(--mut);font-size:14px;borde
     <div>© 2026 Buildora. All rights reserved.</div>
     <div style="display:flex;gap:20px;font-size:13px;">
       <a href="/en/privacy" style="color:var(--text);text-decoration:underline;">Privacy Policy</a>
-      <a href="/en/terms" style="color:var(--text);text-decoration:underline;">Terms of Service</a>
     </div>
   </div>
 </footer>
 <script>document.getElementById('theme').onclick=()=>{const r=document.documentElement;const isL=r.dataset.theme==='light';r.dataset.theme=isL?'dark':'light';localStorage.setItem('theme',isL?'dark':'light');};</script>
-
-<!-- FLOATING TRANSLATION / LANGUAGE SWITCHER -->
-<div id="langToggleWidget" class="fixed top-24 right-6 z-50 flex items-center bg-gray-900/90 border border-white/15 rounded-full p-1 shadow-2xl backdrop-blur-xl transition-all duration-300 hover:border-cyan-500/50">
-  <a id="btnLangUA" href="/privacy" class="px-3 py-1.5 rounded-full text-xs font-bold transition-all text-gray-400 hover:text-white hover:bg-white/5">
-    🇺🇦 UA
-  </a>
-  <a id="btnLangEN" href="/en/privacy" class="px-3 py-1.5 rounded-full text-xs font-bold transition-all bg-gradient-to-r from-violet-600 to-cyan-500 text-white shadow-md">
-    🇬🇧 EN
-  </a>
-</div>
 
 </body>
 </html>
